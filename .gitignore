@@ -1,0 +1,30 @@
+# Secrets (keep the .env.example files)
+.env
+.env.*
+!.env.example
+
+# Backend
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.db
+*.db-journal
+
+# Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.log
+
+# AI assistant files (kept locally, never pushed)
+.claude/
+AGENTS.md
+CLAUDE.md
